@@ -75,3 +75,4 @@ Imported assets are written to the project's `sprites` folder and indexed in the
 GameMaker Studio 2 Ultimate and GML are trademarks of their respective owner. This page describes a Windows build distributed independently of the vendor, and it is not affiliated with or endorsed by the trademark holder. Feature names are used for identification only.
 
 <!-- m:70ddd78d33 -->
+
